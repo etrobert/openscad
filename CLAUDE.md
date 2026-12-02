@@ -6,7 +6,7 @@ a committed `.stl` (`nix develop --command openscad -o out.stl in.scad`).
 ## Printer
 
 Bambu Lab A1, 0.4 nozzle, at `192.168.0.101`, serial `03900D613106171`. The LAN
-access code is in `~/.config/a1-access-code` on tower.
+access code is an agenix secret at `/run/agenix/a1-access-code` on tower.
 
 `./print-a1.sh <model.stl> [--start]` slices headlessly (OrcaSlicer CLI, 0.12mm
 High Quality, PLA Basic, textured plate), uploads via FTPS, and starts the print

@@ -6,7 +6,7 @@
 #   ./print-a1.sh model.stl           # slice + upload only
 #   ./print-a1.sh model.stl --start   # slice + upload + start printing
 #
-# The LAN access code is read from $A1_ACCESS_CODE or ~/.config/a1-access-code.
+# The LAN access code is read from $A1_ACCESS_CODE or /run/agenix/a1-access-code.
 # Note: mid-print pauses for magnet inserts are not supported here — designs
 # that need a pause must go through Bambu Studio by hand.
 
@@ -14,7 +14,7 @@ set -euo pipefail
 
 host=${A1_HOST:-192.168.0.101}
 serial=${A1_SERIAL:-03900D613106171}
-code=${A1_ACCESS_CODE:-$(cat ~/.config/a1-access-code)}
+code=${A1_ACCESS_CODE:-$(cat /run/agenix/a1-access-code)}
 
 stl=$1
 start=${2:-}
